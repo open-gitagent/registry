@@ -1,0 +1,15 @@
+{
+  "name": "autonomous-hr-chatbot",
+  "author": "stepanogil",
+  "description": "Autonomous HR assistant answering employee queries on leave balances, policies, and org data using RAG, pandas, and a calculator — built with LangChain and OpenAI.",
+  "repository": "https://github.com/stepanogil/autonomous-hr-chatbot",
+  "path": "",
+  "version": "1.0.0",
+  "category": "customer-support",
+  "tags": ["hr", "chatbot", "langchain", "openai", "rag", "pinecone", "streamlit", "autonomous-agent", "employee-tools", "policy-retrieval"],
+  "license": "MIT",
+  "model": "openai:gpt-4o",
+  "adapters": ["openai", "system-prompt"],
+  "icon": false,
+  "banner": false
+}

@@ -1,0 +1,14 @@
+{
+  "name": "literature-deep-reading",
+  "author": "yarran-eng",
+  "description": "Rigorous 3-stage academic paper deep-reading & research mentor agent — macro skeleton, mechanism deep-dive, and reproduction roadmap with zero-hallucination epistemic rigour.",
+  "repository": "https://github.com/yarran-eng/literature-deep-reading",
+  "version": "1.0.0",
+  "category": "education",
+  "tags": ["academic", "research", "papers", "mentor", "llm", "feynman", "peer-review", "reproduction", "chinese", "english"],
+  "license": "MIT",
+  "model": "claude-sonnet-4-6",
+  "adapters": ["claude-code", "system-prompt"],
+  "icon": false,
+  "banner": false
+}

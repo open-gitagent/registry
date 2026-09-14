@@ -1,0 +1,17 @@
+{
+  "name": "zomato-wallet-order",
+  "author": "Oruwe",
+  "description": "An autonomous agent that monitors a schedule and orders food using the Zomato MCP and internal wallet balance.",
+  "repository": "https://github.com/Oruwe/zomato-agent.git",
+  "version": "0.1.0",
+  "category": "developer-tools",
+  "tags": [],
+  "license": "MIT",
+  "model": "claude-sonnet-4-5-20250929",
+  "adapters": [
+    "claude-code",
+    "system-prompt"
+  ],
+  "icon": false,
+  "banner": false
+}

@@ -1,0 +1,29 @@
+{
+  "name": "sentinel-risk",
+  "author": "ben1441",
+  "description": "Autonomous Commercial Underwriting & Multi-Agent Regulatory Compliance Officer",
+  "repository": "https://github.com/ben1441/agent-passport",
+  "version": "1.0.0",
+  "category": "finance",
+  "tags": [
+    "commercial-lending",
+    "credit-underwriting",
+    "risk-management",
+    "finra",
+    "sec",
+    "federal-reserve",
+    "segregation-of-duties"
+  ],
+  "license": "Apache-2.0",
+  "model": "claude-opus-4-6",
+  "adapters": [
+    "lyzr",
+    "crewai",
+    "openai",
+    "claude-code",
+    "cursor",
+    "gemini"
+  ],
+  "icon": false,
+  "banner": false
+}

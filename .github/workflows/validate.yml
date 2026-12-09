@@ -9,11 +9,11 @@ jobs:
   validate:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           fetch-depth: 0
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v5
         with:
           node-version: '20'
 
@@ -41,9 +41,13 @@ jobs:
           done
           exit $RESULT
 
+      # Fork PRs get a read-only GITHUB_TOKEN, so the comment below cannot be
+      # posted for them. The job summary always works, and a failed comment
+      # must not turn a passing validation red.
       - name: Comment on PR
         if: always()
-        uses: actions/github-script@v7
+        continue-on-error: true
+        uses: actions/github-script@v8
         with:
           script: |
             const { data: comments } = await github.rest.issues.listComments({
@@ -60,6 +64,8 @@ jobs:
             const emoji = '${{ steps.validate.outcome }}' === 'success' ? '✅' : '❌';
 
             const body = `## Registry Validation ${emoji}\n\n**Status:** ${status}\n\nChanged folders: \`${{ steps.changed.outputs.folders }}\`\n\n---\n*Validated by CI*`;
+
+            await core.summary.addRaw(body).write();
 
             if (botComment) {
               await github.rest.issues.updateComment({
